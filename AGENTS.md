@@ -13,6 +13,7 @@
 
 - Keep shared branches working and never rewrite published history; connected development environments depend on stable commits.
 - Preserve required authentication, AI, assistant and build integrations until replacements are verified; removing names alone must not break the product.
+- AWS Amplify builds opt into Nitro's SSR deployment preset and package allowlisted configuration only in compute; this preserves API routes, the existing preview, and credential isolation.
 - Repository checks run types, lint and focused business-rule tests with a pinned Bun version; this keeps local and GitHub validation consistent.
 - Sathi assistant: chat streams through `/api/sathi/chat` and voice calls through `/api/live`; both verify the user's access token server-side and run all data tools as that user (RLS), and chat history is loaded from the database, never trusted from the browser — keeps the assistant read-only and private per user.
 - Home page presentation stays in the index route, uses bundled imagery and global semantic tokens, and links to existing workflows without changing their data or authentication.

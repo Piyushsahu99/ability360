@@ -1,4 +1,6 @@
 # Roadmap
+- [x] Add AWS Amplify full-stack deployment configuration and validate its deployment contract.
+- [x] Clean nonessential error-reporting branding while preserving functioning service integrations; managed repository metadata is automatically restored.
 - [x] Update README with verified Google service usage and migration status; explain GitHub sync limitations.
 - [ ] Confirm all updates reached GitHub (blocked: repository connection and sync status must be checked in project Git settings).
 - [x] Replace long home process, feature and setup lists with compact visual slides; verify navigation and layout.

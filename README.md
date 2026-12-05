@@ -133,6 +133,10 @@ GitHub Actions runs installation, type checks, lint and tests for pull requests 
 
 ## Deployment status
 
+For AWS hosting preparation, see [Deploy to AWS Amplify Hosting](docs/aws-amplify.md).
+The repository includes `amplify.yml` and an SSR deployment target; AWS deployment
+and existing service connections must still be configured and verified in your account.
+
 ABILITY360 is deployed on Google Cloud Run. Sign-in is provided by Firebase Authentication (email/password and Google), the Sathi chatbot runs on the Gemini API, and application data lives in PostgreSQL on Cloud SQL.
 
 Review server credentials, database migrations, storage permissions and deployment configuration before changing hosting environments.

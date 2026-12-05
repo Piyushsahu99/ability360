@@ -9,7 +9,16 @@ import { mcpPlugin } from "@lovable.dev/mcp-js/stacks/tanstack/vite";
 
 import { liveVoiceDev } from "./live-vite-plugin";
 
+const amplifyNitro = {
+  preset: "aws-amplify",
+  awsAmplify: { runtime: "nodejs22.x" },
+};
+
 export default defineConfig({
+  // AWS builds use SSR compute; the editor and current hosting keep their default target.
+  ...(process.env["AWS_AMPLIFY_BUILD"] === "1"
+    ? { nitro: amplifyNitro }
+    : {}),
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
